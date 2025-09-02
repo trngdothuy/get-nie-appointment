@@ -51,7 +51,7 @@ python3 nie.py <city> <passport> <full name> <country> <year of birth> <telephon
 for example
 
 ```sh
-python3 nie.py  Barcelona AAE1111111 "Ezequiel Leonardo Aceto" ARGENTINA XXXX 64XXXXXXX my-persona-email@gmail.com "AUTORIZACIÓN DE REGRESO"
+python3 nie.py  Barcelona AAE1111111 "Do Thuy Trang" VIETNAM XXXX 64XXXXXXX my-persona-email@gmail.com "AUTORIZACIÓN DE REGRESO"
 ```
 
 ## Parameters
