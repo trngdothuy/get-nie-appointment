@@ -17,13 +17,6 @@ def scroll():
 #click button after scrolling to bottom of page
 def click_button(btnid):
     scroll()
-    # button = driver.find_element(By.ID, btnid)
-    # button = driver.find_element(By.CSS_SELECTOR, 'input[value="Solicitar Cita"]')
-#     button = WebDriverWait(driver, 10).until(
-#     EC.presence_of_element_located((By.ID, btnid))
-# )
-#     driver.execute_script("arguments[0].click();", button)
-#     print("Button clicked")
     try:
         print(f"Looking for button with id='{btnid}' on {driver.current_url}")
         button = WebDriverWait(driver, 10).until(
@@ -38,7 +31,6 @@ def click_button(btnid):
 
 #select option from a drop down menu
 def select_option(menu_id, option):
-    # select = Select(driver.find_element(By.ID, menu_id))
     # Wait up to 10 seconds for the element with the given ID
     select_elem = WebDriverWait(driver, 10).until(
         EC.presence_of_element_located((By.ID, menu_id))
@@ -89,15 +81,6 @@ def go_to_info_page(passport, name, country, expiry):
 
 #ask for an appointment
 def require_appointment():
-    # click_button("btnEnviar")
-#     button = WebDriverWait(driver, 10).until(
-#     EC.element_to_be_clickable((By.ID, "btnEnviar"))
-# )
-    # print("button")
-    # driver.execute_script("arguments[0].click();", button)
-    print("Button clicked")
-    # yeah = driver.page_source
-    # print(yeah)
     if "no hay citas" in driver.page_source:
         no_appointment()
     print("require appointment done")
@@ -132,7 +115,6 @@ def add_info_compl(tel, email):
 
 start()
 try:
-
     city = sys.argv[1] # as defined in the list of cities that the page has
     passport = sys.argv[2]
     name = sys.argv[3]
@@ -159,12 +141,6 @@ try:
         require_appointment()
         try:
             go_to_office_page()
-        #     add_info_compl(tel, email)
-        #     if "no hay citas" not in driver.page_source:
-        #         wait(10)
-        #         break
-        #     else:
-        #         click_button("btnSubmit")
         except:
             no_appointment()
 except KeyboardInterrupt:
