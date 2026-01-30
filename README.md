@@ -56,4 +56,4 @@ python3 nie.py  Barcelona AAE1111111 "Do Thuy Trang" VIETNAM XXXX 64XXXXXXX my-p
 
 ## Parameters
 
-For getting the requiered parameters, city and appointment type, visit: https://sede.administracionespublicas.gob.es/icpplustieb/index/ and complete the process one type manually. Then get the appointment type based on your city (which may vary from city to city).
+For getting the requiered parameters, city and appointment type, visit: https://sede.administracionespublicas.gob.es/icpplustieb/index/ and complete the process one time manually. Then get the appointment type based on your city (which may vary from city to city).
